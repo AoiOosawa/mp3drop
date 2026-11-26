@@ -1,0 +1,16 @@
+appId: info.cheebow.utakana.unofficial
+productName: Utakana
+electronVersion: 38.0.0
+asar: false
+directories:
+  output: release
+files:
+  - electron/**
+  - dist/**
+  - package.json
+  - "!node_modules/**"
+extraMetadata:
+  main: electron/main.cjs
+win:
+  target: portable
+  artifactName: Utakana-${version}-Windows.exe
